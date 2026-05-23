@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+.DS_Store?
+**/._*
+**/.DS_Store
+Thumbs.db
+
+# Dev caches and logs
+.vite/
+.eslintcache
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local

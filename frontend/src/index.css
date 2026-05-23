@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* Typography */
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+
+  /* Harmonious Premium Light HSL Color Palette */
+  --bg-deep: 210 20% 98%;      /* Soft icy off-white */
+  --bg-space: 210 20% 93%;     /* Soft gray-blue */
+  --bg-glass: 0 0% 100%;       /* Pure white glass base */
+  
+  --border-light: 210 24% 16% / 0.08; /* Darker subtle border for light mode */
+  --border-glow: 142 76% 40% / 0.12;
+
+  --primary: 142 76% 32%;       /* Rich Pitch Green with high contrast */
+  --primary-hover: 142 76% 38%;
+  --primary-glow: 142 76% 32% / 0.15;
+
+  --accent: 215 100% 45%;       /* Professional Electric Blue */
+  --accent-hover: 215 100% 52%;
+  --accent-glow: 215 100% 45% / 0.15;
+
+  --danger: 342 100% 45%;        /* Vibrant Rose */
+  --danger-glow: 342 100% 45% / 0.15;
+
+  --success: 142 70% 36%;       /* Rich success green */
+  --success-glow: 142 70% 36% / 0.15;
+
+  --text-primary: 210 24% 15%;   /* Deep Slate Carbon */
+  --text-secondary: 210 16% 38%; /* Muted Slate Charcoal */
+  --text-muted: 210 12% 56%;     /* Light Muted Grey */
+
+  --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.06);
+  --border-radius-lg: 20px;
+  --border-radius-md: 12px;
+  --border-radius-sm: 8px;
+  
+  --transition-smooth: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  --transition-spring: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: hsl(var(--bg-deep));
+  color: hsl(var(--text-primary));
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-image: 
+    radial-gradient(at 0% 0%, hsla(var(--primary), 0.07) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, hsla(var(--accent), 0.05) 0px, transparent 50%),
+    radial-gradient(at 50% 50%, hsla(var(--bg-space), 0.4) 0px, transparent 100%);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+/* Custom Scrollbar for Luxury Aesthetics */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(var(--bg-deep));
+}
+::-webkit-scrollbar-thumb {
+  background: hsla(var(--text-muted), 0.3);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsla(var(--primary), 0.5);
+}
+
+/* Shared Premium Utility Classes (Glassmorphism & Soft Glows) */
+.glass-card {
+  background: hsla(var(--bg-glass), 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid hsla(var(--border-light));
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--glass-shadow);
+  transition: var(--transition-smooth);
+}
+
+.glass-card:hover {
+  border-color: hsla(var(--primary), 0.25);
+  box-shadow: 0 12px 40px 0 rgba(31, 38, 135, 0.12);
+}
+
+.glass-panel {
+  background: hsla(var(--bg-glass), 0.85);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+  border: 1px solid hsla(var(--border-light));
+}
+
+.btn-primary {
+  background: hsla(var(--primary), 0.08);
+  color: hsl(var(--primary));
+  border: 1px solid hsla(var(--primary), 0.25);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.75rem 1.75rem;
+  border-radius: var(--border-radius-md);
+  cursor: pointer;
+  box-shadow: 0 4px 15px hsla(var(--primary), 0.05);
+  transition: var(--transition-spring);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  outline: none;
+}
+
+.btn-primary:hover {
+  background: hsla(var(--primary), 0.16);
+  border-color: hsla(var(--primary), 0.45);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px hsla(var(--primary), 0.15);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  background: hsla(var(--text-primary), 0.04);
+  color: hsl(var(--text-primary));
+  border: 1px solid hsla(var(--border-light));
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 0.75rem 1.75rem;
+  border-radius: var(--border-radius-md);
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-secondary:hover {
+  background: hsla(var(--text-primary), 0.08);
+  border-color: hsla(var(--text-primary), 0.18);
+}
+
+.btn-accent {
+  background: hsla(var(--accent), 0.08);
+  color: hsl(var(--accent));
+  border: 1px solid hsla(var(--accent), 0.25);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1rem;
+  padding: 0.75rem 1.75rem;
+  border-radius: var(--border-radius-md);
+  cursor: pointer;
+  box-shadow: 0 4px 15px hsla(var(--accent), 0.05);
+  transition: var(--transition-spring);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.btn-accent:hover {
+  background: hsla(var(--accent), 0.16);
+  border-color: hsla(var(--accent), 0.45);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px hsla(var(--accent), 0.15);
+}
+
+.text-gradient-purple {
+  background: linear-gradient(135deg, hsl(var(--text-primary)) 30%, hsl(var(--primary)) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-cyan {
+  background: linear-gradient(135deg, hsl(var(--accent)) 0%, hsl(var(--text-primary)) 70%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Micro-animations and Keyframes */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 10px hsla(var(--primary), 0.2);
+  }
+  50% {
+    box-shadow: 0 0 25px hsla(var(--primary), 0.5);
+  }
+}
+
+@keyframes bid-scale {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.08); filter: brightness(1.2); }
+  100% { transform: scale(1); }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s infinite ease-in-out;
+}
+
+.animate-bid {
+  animation: bid-scale 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Loading Spinner */
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid hsla(var(--border-light));
+  border-top-color: hsl(var(--primary));
+  border-radius: 50%;
+  animation: spin 1s infinite linear;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
