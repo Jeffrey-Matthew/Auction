@@ -90,7 +90,7 @@ export default function NewAuctionModal({ isOpen, onClose, onAuctionCreated }) {
       <div 
         className={`${styles.modal} glass-card`} 
         onClick={(e) => e.stopPropagation()}
-        style={{ maxWidth: '580px' }}
+        style={{ maxWidth: '580px', background: 'hsl(var(--bg-glass))', color: 'hsl(var(--text-primary))' }}
       >
         <button className={styles.modalClose} onClick={onClose}>
           <X size={24} />

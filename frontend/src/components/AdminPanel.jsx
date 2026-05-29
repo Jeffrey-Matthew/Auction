@@ -332,8 +332,8 @@ export default function AdminPanel({ onBackClick }) {
 
       {/* Add / Edit Player Modal */}
       {(isAddModalOpen || isEditModalOpen) && (
-        <div style={{ position: 'fixed', top: 0, left: 0, right: 0, bottom: 0, background: 'rgba(0,0,0,0.5)', backdropFilter: 'blur(4px)', display: 'flex', justifyContent: 'center', alignItems: 'center', zIndex: 3000, padding: '1rem' }}>
-          <div className="glass-card" style={{ width: '100%', maxWidth: '600px', padding: '2rem', display: 'flex', flexDirection: 'column', gap: '1.25rem', overflowY: 'auto', maxHeight: '90vh' }}>
+        <div style={{ position: 'fixed', top: 0, left: 0, right: 0, bottom: 0, background: 'hsla(var(--text-primary), 0.15)', backdropFilter: 'blur(10px)', WebkitBackdropFilter: 'blur(10px)', display: 'flex', justifyContent: 'center', alignItems: 'center', zIndex: 3000, padding: '1rem' }}>
+          <div className="glass-card" style={{ width: '100%', maxWidth: '600px', padding: '2rem', display: 'flex', flexDirection: 'column', gap: '1.25rem', overflowY: 'auto', maxHeight: '90vh', background: 'hsl(var(--bg-glass))', border: '1px solid hsla(var(--border-light))', color: 'hsl(var(--text-primary))', boxShadow: '0 20px 50px rgba(0, 0, 0, 0.08)' }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', borderBottom: '1px solid hsla(var(--border-light))', paddingBottom: '0.8rem' }}>
               <h3 style={{ margin: 0, fontFamily: 'var(--font-heading)', fontSize: '1.3rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
                 <Award size={20} style={{ color: 'hsl(var(--accent))' }} />
